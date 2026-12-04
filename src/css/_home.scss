@@ -147,8 +147,7 @@
 .btn--on-media {
   --btn-fg: #f4f2ed;
   --btn-border: rgb(244 242 237 / 0.45);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  --btn-bg: rgb(11 14 12 / 0.35);
 
   &:hover {
     --btn-bg: #f4f2ed;
@@ -236,8 +235,7 @@
   max-width: min(14rem, 80vw);
   padding: 0.4em 0.75em;
   border-radius: var(--radius-s);
-  background: rgb(11 14 12 / 0.82);
-  backdrop-filter: blur(8px);
+  background: rgb(11 14 12 / 0.9);
   color: #f4f2ed;
   font-size: var(--step--1);
   line-height: 1.25;

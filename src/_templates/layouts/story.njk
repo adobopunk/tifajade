@@ -14,7 +14,7 @@ bodyClass: "page-story"
     {% include "partials/story-image.njk" %}
     <div class="story-cover__shade" aria-hidden="true"></div>
     <div class="story-cover__text container">
-      <p class="label">Story · {{ page.date | readableDate }}</p>
+      <p class="label">{{ page.date | readableDate }}</p>
       <h1 class="display" data-split>{{ title }}</h1>
       {%- if description %}<p class="lede">{{ description }}</p>{% endif %}
     </div>
@@ -22,7 +22,7 @@ bodyClass: "page-story"
   {%- else %}
   <header class="story-head container container--narrow">
     <a href="/stories/" class="case-back link-arrow link-arrow--back" data-reveal>All stories</a>
-    <p class="label" data-reveal>Story · {{ page.date | readableDate }}</p>
+    <p class="label" data-reveal>{{ page.date | readableDate }}</p>
     <h1 class="headline" data-split>{{ title }}</h1>
     {%- if description %}<p class="lede story-head__dek" data-reveal>{{ description }}</p>{% endif %}
   </header>

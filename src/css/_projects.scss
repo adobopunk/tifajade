@@ -21,9 +21,7 @@
   padding: 4px;
   border: 1px solid var(--line);
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--paper) 40%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--paper) 85%, transparent);
 }
 
 .segmented__thumb {

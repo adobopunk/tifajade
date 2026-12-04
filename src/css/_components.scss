@@ -85,6 +85,11 @@
   &[aria-current="page"] {
     background-size: 100% 1px;
   }
+
+  // No hover on touch screens, so the underline always shows there
+  @media (hover: none) {
+    background-size: 100% 1px;
+  }
 }
 
 .tag {
@@ -103,8 +108,8 @@
 .icon-btn {
   display: inline-grid;
   place-items: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
   border-radius: 50%;
   transition: background-color var(--dur-fast) var(--ease-out);
 

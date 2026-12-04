@@ -67,5 +67,13 @@ export function initReveal({ reducedMotion }) {
     { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
   );
 
-  targets.forEach((el) => observer.observe(el));
+  // Blocks already on screen at load show at once; headlines still split in
+  const fold = window.innerHeight;
+  targets.forEach((el) => {
+    if (!el.hasAttribute("data-split") && el.getBoundingClientRect().top < fold) {
+      el.classList.add("reveal-now", "is-revealed");
+      return;
+    }
+    observer.observe(el);
+  });
 }
